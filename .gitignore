@@ -1,0 +1,57 @@
+# Build outputs
+*.o
+*.a
+*.so
+*.d
+
+# Test harness binaries
+/test/test_chacha20
+/test/test_decrypt_stub
+/test/test_elf_parser
+/test/test_loader
+/test/test_loader_e2e
+/test/test_mapper
+/test/test_region_tracker
+/test/test_relocator
+/test/test_sleep_engine
+/test/test_timer_wake
+
+# Payload binaries generated from test/payloads/*.c
+/test/payloads/hello_pie
+/test/payloads/hello_static
+/test/payloads/realistic_payload
+/test/payloads/sleeper
+
+# Stager generated artifacts
+/stager/stager.o
+/stager/stager.bin
+/stager/stager_blob.h
+/stager/stage2_hello.bin
+/stager/test_harness
+
+# Local/editor state
+/.agents/
+/.claude/
+/.obsidian/
+/AGENTS.md
+/CLAUDE.md
+*.swp
+*~
+
+# Local scratch files and screenshots
+/docs/
+/notes/
+/detection/
+/Notes.md
+/Untitled.canvas
+/Untitled*.base
+/Screenshot*.png
+/Pasted image*.png
+/image.png
+
+# Local validation/detection scripts
+/test/vm/run_validation.sh
+
+# Python cache
+__pycache__/
+*.py[cod]
